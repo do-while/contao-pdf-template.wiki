@@ -1,0 +1,3 @@
+# contao-pdf-template
+
+**With the pdf-template extension, you can style the PDF output in the article (syndication) with a PDF template file.**
