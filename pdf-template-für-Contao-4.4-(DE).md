@@ -15,7 +15,7 @@ Die HTML- und CSS-Unterstüzung von TCPDF ist sehr eingeschränkt. Folgende Tags
 ANMERKUNG: Alle HTML-Attribute müssen mit Anführungszeichen umschlossen sein.
 
 
-### CSS hinzufügen
+### Ausgabe-CSS hinzufügen
 Für die Ausgabe bindet die Erweiterung eine eigene CSS in /files/tcpdf.css ein, die in den Einstellungen auch deaktiviert werden kann. Mit den CSS-Anweisungen muss man viel probieren, es gibt leider keine aktuelle Liste, was TCPDF an CSS versteht und was nicht. Oft geht es nicht nur eine Klasse anzugeben, wenn man aber das Element mit angibt funktioniert es. Beispiel: .myclass geht nicht, div.myclass funktioniert.
 
 
